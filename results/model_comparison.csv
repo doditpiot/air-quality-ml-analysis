@@ -1,0 +1,7 @@
+model,rmse,r2
+Random Forest,0.118622,0.999991
+Gradient Boosting,0.133432,0.999988
+XGBoost,0.222493,0.999967
+KNN Regressor,0.839883,0.999535
+Linear Regression,1.218602,0.999022
+SVR,8.488433,0.952544
